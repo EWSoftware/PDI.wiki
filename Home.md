@@ -27,3 +27,15 @@ In order to build the source code you will need the following tools:
 To build the projects, open the solution files (_\*.sln_) in each of the *Source\\* (required), *Doc\\*
 (optional), and *Demos\\* folders and build them.  You can also run the *MasterBuild.bat* script from a command
 prompt to build the projects.
+
+## Making a Donation
+If you would like to support this project, you can make a donation of any amount you like by clicking on the
+PayPal donation button below. If you would prefer to donate via check or money order (USD), please send me an
+e-mail at Eric@EWoodruff.us and I will reply with my mailing address.
+
+[![Make donations with PayPal - It's fast, free and secure!](../blob/master/Doc/Media/PayPal.gif?raw=true)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2WTMSHLTMNV2J)
+
+The above method of donating is secure. PayPal guarantees your privacy and security. I never receive details
+of your payment other than the amount, your name, e-mail address, and any optionally entered information.
+
+Thanks to those of you that have made a donation. It is much appreciated!
