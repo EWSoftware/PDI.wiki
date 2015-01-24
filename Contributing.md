@@ -1,3 +1,7 @@
+- [Issues](#issues)
+- [Contributing to the Project](#contributing-to-the-project)
+- [Coding Style](#coding-style)
+
 ## Issues
 If you don't feel like working on the code yourself, filing an issue and letting me handle the change is fine.
 You don't need to file an issue for trivial changes (i.e. typos, minor fixes, etc.).  Just send a pull request
