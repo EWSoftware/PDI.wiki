@@ -13,7 +13,7 @@ In order to build the source code you will need the following tools:
 * Required:
   - Visual Studio 2010 SP1 or later.  Required to build the projects for the library and demos.
 * Optional:
-  - Sandcastle Help File Builder (https://github.com/EWSoftware/SHFB).  Used to build the help file.
+  - [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB).  Used to build the help file.
 
 ## Folder Layout
 *Demos* - This folder contains Windows Forms and website demos in C# and VB.NET.
