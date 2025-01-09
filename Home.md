@@ -11,7 +11,7 @@ In order to use the EWSofware Personal Data Interchange Library you will need Vi
 In order to build the source code you will need the following tools:
 
 * Required:
-  - Visual Studio 2017 15.5 or later.  Required to build the projects for the library and demos.
+  - Visual Studio 2022 or later.  Required to build the projects for the library and demos.
 * Optional:
   - [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB).  Used to build the help file.
 
