@@ -36,7 +36,4 @@ If you would like to support this project, you can make a donation of any amount
 
 [![Make donations with PayPal - It's fast, free and secure!](https://raw.githubusercontent.com/EWSoftware/PDI/master/Doc/media/PayPal.gif)](https://www.paypal.com/donate/?hosted_button_id=2WTMSHLTMNV2J)
 
-The above method of donating is secure. PayPal guarantees your privacy and security. I never receive details
-of your payment other than the amount, your name, e-mail address, and any optionally entered information.
-
 Thanks to those of you that have made a donation. It is much appreciated!
